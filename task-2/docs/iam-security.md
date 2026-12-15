@@ -1,9 +1,16 @@
-# Identity and Access Management (IAM) & Security
+# IAM and Security
 
-## Overview
+IAM (Identity and Access Management) is how we control who has access to what in Google Cloud.
 
-## Principals, Roles, and Permissions
+## Main Concepts
+- Principals (users, groups or service accounts)
+- Roles (a collection of permissions)
+- Permissions (what actions are allowed)
+- Service Accounts (accounts used by apps or VMs instead of people)
 
-## Principle of Least Privilege
+## Types of Roles
+- Basic roles (Owner, Editor, Viewer)
+- Predefined roles (made by Google for specific services)
+- Custom roles (when we want to pick exact permissions ourselves)
 
-## Service Accounts
+The main idea is least privilege, which just means giving users only the permissions they actually need and nothing extra.
