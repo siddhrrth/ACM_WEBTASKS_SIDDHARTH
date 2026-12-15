@@ -9,8 +9,5 @@
 ## Steps followed
 Pending.
 
-## Screenshots
-Pending.
-
 ## Result
 Not completed yet.

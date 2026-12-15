@@ -6,8 +6,5 @@
 3. Explored its overview and documentation.
 4. Learned that it is used to create and manage virtual machines.
 
-## Screenshot
-- Compute Engine API page
-
 ## Result
 Explored Compute Engine. VM creation is not completed yet.
