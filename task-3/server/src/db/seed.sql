@@ -5,14 +5,14 @@ VALUES
   (
     'Aarav Nair',
     'aarav@campus.edu',
-    '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy',
+    '$2a$10$5YBugk7ENJUR02Z0yqfzJuISziAWlb8K.uHxEy3wtU./Af1EhZmru',
     'Computer Science',
     'student'
   ),
   (
     'Meera Krishnan',
     'meera@campus.edu',
-    '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy',
+    '$2a$10$5YBugk7ENJUR02Z0yqfzJuISziAWlb8K.uHxEy3wtU./Af1EhZmru',
     'Electronics & Communication',
     'admin'
   )
