@@ -1,12 +1,12 @@
 # Compute Engine
 
-Google Compute Engine is the IaaS service in GCP that lets us create and run virtual machines (VMs) on Google's infrastructure. Instead of buying a physical server, we can spin up a VM in a few seconds and use it just like a normal computer or server.
+Compute Engine is GCP's service to create and run virtual machines (VMs). Instead of buying a server, we can create a VM in seconds and use it like a normal computer.
 
 ## Features
-- Virtual machine instances that can be created, started, stopped or deleted anytime
-- Different machine types depending on how much CPU and RAM our workload needs
-- Multiple operating system choices like Ubuntu, Debian, CentOS or Windows
-- Built in SSH access right from the browser so connecting to a Linux VM is pretty easy
-- Basic VM management options like monitoring CPU usage, resizing disks and checking logs
+- create, start, stop or delete VM instances anytime
+- pick machine types based on CPU and RAM needed
+- choose OS like Ubuntu, Debian or Windows
+- connect easily using SSH from the browser
+- check CPU usage, logs and manage disks
 
-It is useful when we want full control over the server environment and want to run custom apps without dealing with physical hardware maintenence.
+Good for running custom apps without dealing with physical hardware maintenence.

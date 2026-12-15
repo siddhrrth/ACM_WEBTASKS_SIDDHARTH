@@ -1,16 +1,16 @@
 # IAM and Security
 
-Identity and Access Management (IAM) is the system in Google Cloud that controls who has access to which resources and what actions they are allowed to do. Without IAM anyone with access to a project could accidentally delete or change important things.
+IAM (Identity and Access Management) controls who can access which resources in GCP and what they are allowed to do.
 
 ## Main Concepts
-- Principals: Who is requesting access, like a Google account user, a group, or a service account.
-- Roles: A group of permissions bundled together so we dont have to assign every single permission manually.
-- Permissions: Specific actions like creating a VM or reading a storage bucket.
-- Service Accounts: Special accounts used by applications or VMs instead of human users to talk to other GCP services securely.
+- Principals - who is accessing (a user, group or service account).
+- Roles - a bundle of permissions.
+- Permissions - specific actions like creating a VM or reading a bucket.
+- Service Accounts - accounts used by apps or VMs instead of people.
 
 ## Types of Roles
-- Basic roles: Broad roles like Owner, Editor and Viewer.
-- Predefined roles: Roles created by Google for specific services with more focused permissions.
-- Custom roles: Roles we create ourselves when predefined ones dont match what we need.
+- Basic roles - Owner, Editor, Viewer
+- Predefined roles - made by Google for specific services
+- Custom roles - when we want to pick exact permissions ourselves
 
-A key security rule in IAM is the principle of least privilege, which basically means giving users only the exact permissions they need to do their work and nothing extra. Keeping credentials and keys private is also super importent.
+Least privilege means giving users only the permissions they actually need, and keeping keys private is super importent.
