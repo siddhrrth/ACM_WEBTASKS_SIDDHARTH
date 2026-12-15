@@ -1,0 +1,237 @@
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.step-cell {
+  padding: 32px;
+  border-right: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step-cell:last-child {
+  border-right: none;
+}
+
+.step-cell h3 {
+  font-size: 20px;
+}
+
+.step-cell p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.join-split {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+.join-form-col {
+  padding: 48px 36px;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.join-form-col h2,
+.join-contact-col h2 {
+  font-size: 28px;
+}
+
+.join-form-sub {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  max-width: 560px;
+}
+
+.join-form {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-row label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-primary);
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-primary);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 6px;
+}
+
+.form-confirmation {
+  margin-top: 12px;
+  padding: 28px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.confirmation-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.confirm-icon {
+  color: var(--status-verified);
+}
+
+.confirmation-head h3 {
+  font-size: 20px;
+}
+
+.confirm-details {
+  margin: 0;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  padding: 14px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.confirm-details div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.confirm-details dt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.confirm-details dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.join-contact-col {
+  padding: 48px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-blocks {
+  margin-top: 12px;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-surface);
+}
+
+.contact-block {
+  padding: 22px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-block:last-child {
+  border-bottom: none;
+}
+
+.contact-primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--acm-blue-bright);
+}
+
+.contact-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.contact-social-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-social-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-light);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-primary);
+}
+
+.contact-social-list a:hover {
+  border-color: var(--acm-blue);
+  color: var(--acm-blue);
+}
+
+@media (max-width: 960px) {
+  .steps-grid,
+  .join-split {
+    grid-template-columns: 1fr;
+  }
+
+  .step-cell,
+  .join-form-col {
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .join-form-col,
+  .join-contact-col {
+    padding: 36px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

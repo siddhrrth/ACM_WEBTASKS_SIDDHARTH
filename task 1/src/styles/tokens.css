@@ -1,0 +1,45 @@
+:root {
+  /* Dark Architectural Surfaces — North-inspired obsidian & ACM deep slate */
+  --bg-canvas: #080c14;
+  --bg-surface: #0d1320;
+  --bg-subtle: #131c2e;
+  --bg-ink: #05080f;
+  --bg-ink-elevated: #11192a;
+  --bg-ink-hover: #17233a;
+
+  /* Hairlines & Structural Rules */
+  --border-light: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-ink: rgba(255, 255, 255, 0.1);
+  --border-ink-strong: rgba(255, 255, 255, 0.2);
+
+  /* Typography Ink */
+  --text-primary: #f3f6fb;
+  --text-secondary: #a6b4ca;
+  --text-muted: #71819c;
+  --text-on-ink: #f3f6fb;
+  --text-on-ink-secondary: #a6b4ca;
+  --text-on-ink-muted: #71819c;
+
+  /* ACM Restrained Brand Accents */
+  --acm-blue: #0085ca;
+  --acm-blue-bright: #38bdf8;
+  --acm-blue-hover: #0ea5e9;
+  --acm-tint: rgba(14, 165, 233, 0.12);
+  --acm-tint-border: rgba(56, 189, 248, 0.28);
+
+  --status-verified: #34d399;
+  --status-verified-bg: rgba(16, 185, 129, 0.12);
+  --status-placeholder: #fbbf24;
+  --status-placeholder-bg: rgba(245, 158, 11, 0.12);
+
+  /* Font Stacks */
+  --font-display: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Motion */
+  --container-max: 1320px;
+  --header-height: 72px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

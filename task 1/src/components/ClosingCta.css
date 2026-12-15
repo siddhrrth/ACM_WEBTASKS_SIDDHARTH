@@ -1,0 +1,36 @@
+.closing-cta-inner {
+  padding: 80px 32px;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.closing-cta-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.closing-cta-copy .section-lead {
+  max-width: 580px;
+}
+
+.closing-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .closing-cta-inner {
+    grid-template-columns: 1fr;
+    padding: 56px 24px;
+    gap: 28px;
+  }
+
+  .closing-cta-actions {
+    justify-content: flex-start;
+  }
+}
