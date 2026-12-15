@@ -2,8 +2,9 @@
 
 A full-stack web app built for students to share, search, and discuss academic resources like lecture notes, lab manuals, past papers, cheatsheets, and project guides.
 
-## Live Backend
-- **API Health Check:** https://student-resource-hub-api-4dsf.onrender.com/api/health
+## Live Links
+- **Frontend (Vercel):** https://acm-webtasks-siddharth.vercel.app/
+- **Backend API (Render):** https://student-resource-hub-api-4dsf.onrender.com/api/health
 - **Demo Account:** `aarav@campus.edu` / `Student@123`
 
 ## How It's Built
