@@ -1,11 +1,11 @@
 # Cloud Computing Fundamentals
 
-Cloud computing basically means using computing services like servers, storage and databases over the internet instead of buying and maintaining physical hardware.
+Cloud computing is just using servers, storage, and other computing stuff over the internet instead of having physical hardware with us.
 
 ## Service Models
-- IaaS - gives virtual machines, storage and networking.
-- PaaS - gives a ready platform to build and deploy apps.
-- SaaS - software we just use directly over the internet.
+- IaaS - gives virtual machines, storage and networking
+- PaaS - gives a platform to build and deploy apps
+- SaaS - software we use directly on the internet
 
 ## Deployment Models
 - Public Cloud
@@ -13,7 +13,7 @@ Cloud computing basically means using computing services like servers, storage a
 - Hybrid Cloud
 
 ## Benefits
-- Easy to scale up or down
-- Saves cost compared to owning hardware
-- Flexible and easy to access from anywhere
-- Good uptime and availability
+- easy to scale
+- saves cost
+- flexible to use
+- high availability and easy access

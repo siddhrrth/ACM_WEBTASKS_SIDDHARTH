@@ -1,16 +1,16 @@
 # Cloud Storage
 
-Google Cloud Storage is used to store and access files (objects) in the cloud.
+Google Cloud Storage is an object storage service for storing and accessing files.
 
 ## Main Concepts
-- Buckets: like main folders/containers that hold our files.
-- Objects: the actual files stored inside buckets.
-- Storage Classes: different tiers depending on how often we need to access the data.
+- Buckets - containers where we keep our files
+- Objects - the actual files stored in buckets
+- Storage Classes - options depending on how often we access the data
 
 ## Storage Classes
-- Standard (for frequently used data)
+- Standard
 - Nearline
 - Coldline
-- Archive (for long term backup)
+- Archive
 
-It also gives options to control who can access the files and manage data lifecycle.
+It also lets us set access control and manage the stored data.

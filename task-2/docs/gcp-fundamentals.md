@@ -1,12 +1,12 @@
 # Google Cloud Platform
 
-GCP is Google's cloud platform that lets us run apps, store data and manage cloud resources.
+GCP is Google's cloud platform used to host apps, store files, and run services.
 
 ## Main Concepts
-- Projects: used to group and organize all our cloud resources.
-- Regions: the actual geographical locations where resources live.
-- Zones: smaller isolated areas inside a region.
-- Cloud Console: the web dashboard used to manage everything in GCP.
-- Cloud Shell: a command-line terminal right inside the browser.
+- Projects - used to keep all cloud resources organized in one place
+- Regions - geographical locations where resources are hosted
+- Zones - smaller areas inside a region
+- Cloud Console - the web dashboard for managing GCP
+- Cloud Shell - command line terminal in the browser
 
-Overall GCP has services for compute, storage, networking, databases and a lot more.
+It has services for compute, storage, networking, databases etc.

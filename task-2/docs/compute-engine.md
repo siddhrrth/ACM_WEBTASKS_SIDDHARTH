@@ -1,12 +1,12 @@
 # Compute Engine
 
-Compute Engine is GCP's service for creating and running virtual machines (VMs).
+Compute Engine is a GCP service used to create and manage virtual machines.
 
 ## Features
-- Create and manage VM instances
-- Pick from different machine types based on CPU/RAM needed
-- Choose different operating systems like Linux or Windows
-- Connect using SSH
-- Start, stop and monitor VMs easily
+- VM instances
+- different machine types
+- multiple OS options
+- SSH access
+- basic VM management (start, stop, etc)
 
-It lets us run applications on virtual servers without worrying about physical hardware.
+We can run apps on virtual servers without worrying about maintaining physical servers.
