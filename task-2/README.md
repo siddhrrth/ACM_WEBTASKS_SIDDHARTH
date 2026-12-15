@@ -1,14 +1,14 @@
 # Task 2: Cloud Computing
 
-This folder has my notes and practical work for Task 2 (Google Cloud Platform) of the ACM Student Chapter Web SIG recruitment.
+Here lies the material for my Task 2 related files..
 
-## What I covered
-- Basic cloud computing and GCP concepts
-- Setting up a GCP project and checking out the console
-- Creating a Cloud Storage bucket and testing file upload/download
-- Spinning up a Compute Engine VM and managing it
-- Understanding IAM roles, permissions and basic security
-
+## what all i covered
+- Introduction to cloud computing concepts and GCP services
+- Configuring a Google Cloud Platform Project and exploring the console features
+- Provisioning a Cloud Storage bucket and file uploading/downloading
+- VM creation on Compute Engine platform
+- Basic concepts about IAM, roles, permissions and security
+  
 ## Folders
 - [`docs/`](./docs/) - short notes on cloud, GCP, Compute Engine, Cloud Storage and IAM
 - [`practical/`](./practical/) - what I did hands-on for project setup, storage, VM and IAM
