@@ -1,4 +1,4 @@
-# ACM Web SIG Recruitment — Task 2: Cloud Computing (GCP)
+# Task 2: Cloud Computing
 
 This folder has my notes and practical work for Task 2 (Google Cloud Platform) of the ACM Student Chapter Web SIG recruitment.
 
@@ -12,6 +12,4 @@ This folder has my notes and practical work for Task 2 (Google Cloud Platform) o
 ## Folders
 - [`docs/`](./docs/) - short notes on cloud, GCP, Compute Engine, Cloud Storage and IAM
 - [`practical/`](./practical/) - what I did hands-on for project setup, storage, VM and IAM
-- [`architecture/`](./architecture/architecture.md) - basic architecture overview
 - [`screenshots/`](./screenshots/) - screenshots from the GCP console
-- [`resources/`](./resources/references.md) - links and references I used
