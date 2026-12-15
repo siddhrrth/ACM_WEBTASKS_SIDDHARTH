@@ -1,6 +1,4 @@
 
-## Implementation Status
-
 Status: Blocked by billing requirements.
 
 ### Exploration
