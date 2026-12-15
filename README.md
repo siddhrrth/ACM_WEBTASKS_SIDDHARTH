@@ -1,8 +1,8 @@
 # ACM WEB RECRUITMENT TASKS
 
-Name: Siddharth S
-Roll No: AM.SC.U4CSE25349
-Branch: CSE Core
+- Name: Siddharth S 
+- Roll No: AM.SC.U4CSE25349
+- Branch: CSE Core
 
 This repository contains my solutions for the SIG AI recruitment tasks.
 
