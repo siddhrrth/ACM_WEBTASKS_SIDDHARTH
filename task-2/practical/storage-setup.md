@@ -2,12 +2,11 @@
 
 ## Steps followed
 1. Opened Cloud Storage in Google Cloud Console.
-2. Went to the Buckets section.
-3. Tried to create a new bucket.
-4. Explored the available storage options.
-
-## Issue
-Bucket creation required billing to be enabled, so I couldn't complete it.
+2. Created a new storage bucket.
+3. Selected the location and storage class.
+4. Configured access control.
+5. Uploaded a sample text file.
+6. Checked the uploaded file and downloaded it.
 
 ## Result
-Explored the Cloud Storage interface and its basic options.
+Successfully created a storage bucket and tested file upload and download.

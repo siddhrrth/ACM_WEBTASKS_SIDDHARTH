@@ -2,9 +2,12 @@
 
 ## Steps followed
 1. Opened Compute Engine in Google Cloud Console.
-2. Located the Compute Engine API.
-3. Explored its overview and documentation.
-4. Learned that it is used to create and manage virtual machines.
+2. Enabled the Compute Engine API.
+3. Created a virtual machine instance.
+4. Selected the machine type and operating system.
+5. Explored the VM configuration.
+6. Accessed the instance and explored its management options.
+7. Stopped the instance after testing.
 
 ## Result
-Explored Compute Engine. VM creation is not completed yet.
+Successfully created and explored a virtual machine using Google Compute Engine.
