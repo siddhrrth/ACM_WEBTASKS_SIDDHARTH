@@ -1,13 +1,16 @@
+# Cloud Storage
 
-Status: Blocked by billing requirements.
+## Steps followed
+1. Opened Cloud Storage in Google Cloud Console.
+2. Went to the Buckets section.
+3. Tried to create a new bucket.
+4. Explored the available storage options.
 
-### Exploration
-- Explored Google Cloud Storage.
-- Reviewed bucket configuration options.
-- Studied storage classes and access control.
-- Reviewed object storage concepts.
+## Issue
+Bucket creation required billing to be enabled, so I couldn't complete it.
 
-### Limitation
-Bucket creation could not be completed because
-the project requires billing to be enabled.
-No bucket or uploaded object was created.
+## Screenshot
+- Billing requirement message
+
+## Result
+Explored the Cloud Storage interface and its basic options.

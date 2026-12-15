@@ -1,9 +1,16 @@
-# IAM Configuration
+# IAM
 
-## Objectives
+## Topics to explore
+- Users and permissions
+- IAM roles
+- Service accounts
+- Authentication and authorization
 
-## Roles & Permissions Applied
+## Steps followed
+Pending.
 
-## Steps
+## Screenshots
+Pending.
 
-## Verification & Notes
+## Result
+Not completed yet.
