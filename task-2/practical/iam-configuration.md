@@ -1,18 +1,7 @@
 # IAM Configuration
 
-## Steps followed
-1. Opened IAM & Admin in Google Cloud Console.
-2. Explored the project permissions.
-3. Checked the available IAM roles.
-4. Explored predefined roles and their permissions.
-5. Checked service accounts.
-6. Explored how access is managed in GCP.
+- Opened IAM & Admin and checked the project permissions.
+- Looked at predefined IAM roles, permissions and service accounts to see how access works in GCP.
+- Kept least privilege in mind, avoided extra permissions and kept credentials private.
 
-## Security
-- Followed the principle of least privilege.
-- Avoided unnecessary permissions.
-- Checked access before assigning roles.
-- Kept credentials private.
-
-## Result
-Explored IAM and understood how users, roles and permissions are managed in Google Cloud.
+Understood the basics of how users, roles and permisisons are managed in GCP.

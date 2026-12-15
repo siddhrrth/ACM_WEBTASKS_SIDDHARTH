@@ -1,11 +1,7 @@
 # GCP Project Setup
 
-## Steps followed
-1. Opened Google Cloud Console.
-2. Created a new project named ACM GCP Recruitment.
-3. Selected the project.
-4. Explored the project dashboard and settings.
-5. Checked the project ID, regions and zones.
+- Opened Google Cloud Console and made a new project called ACM GCP Recruitment.
+- Selected the project and checked out the dashboard and basic settings.
+- Noted down the project ID and looked at available regions and zones.
 
-## Result
-Successfully created a GCP project and explored the console.
+Got the project setup done and explored the console.

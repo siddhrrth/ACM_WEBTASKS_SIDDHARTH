@@ -1,12 +1,7 @@
 # Cloud Storage
 
-## Steps followed
-1. Opened Cloud Storage in Google Cloud Console.
-2. Created a new storage bucket.
-3. Selected the location and storage class.
-4. Configured access control.
-5. Uploaded a sample text file.
-6. Checked the uploaded file and downloaded it.
+- Went to Cloud Storage in the console and created a new bucket.
+- Picked the location and storage class and set the access control.
+- Uploaded a sample text file, checked it in the bucket and downloaded it back to test.
 
-## Result
-Successfully created a storage bucket and tested file upload and download.
+Bucket creation and file upload/download worked fine.
